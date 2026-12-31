@@ -131,10 +131,10 @@ jobs:
           - container_tag: x86_64-21.02.7
             ver: "22.03-"
 
-          - container_tag: x86_64-24.10.8
+          - container_tag: x86_64-24.10
             ver: "23.05-24.10"
 
-          - container_tag: x86-64-25.12.7
+          - container_tag: x86-64-25.12
             ver: "25.12+"
     steps:
       - name: Checkout
