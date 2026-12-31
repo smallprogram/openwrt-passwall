@@ -131,7 +131,7 @@ jobs:
           - container_tag: x86_64-21.02.7
             ver: "22.03-"
 
-          - container_tag: x86_64-24.10.5
+          - container_tag: x86_64-24.10.7
             ver: "23.05-24.10"
 
           - container_tag: x86-64-SNAPSHOT
